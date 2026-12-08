@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: FlightBookingApplication
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+
